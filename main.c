@@ -1,3 +1,6 @@
+#include <string.h>
+#include <ctype.h>
+
 int is_palindrome(char str[])
 {
     int left = 0;
